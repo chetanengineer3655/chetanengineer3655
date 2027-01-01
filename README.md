@@ -1,14 +1,12 @@
 # Hello 👋
 
-I'm a Diploma Computer Engineering student learning Python.
+I'm a Diploma Computer Engineering student. This profile is a place to keep my programming practice and semester work organized.
 
-## Currently learning
-- Python basics and file handling
-- NumPy and pandas basics
-- Git and GitHub
+## Semester work
+- [Diploma in Computer Engineering](https://github.com/chetanengineer3655/diploma-computer-engineering) — starting with Semester 1 C practice
 
-## My work
-- [Python practice projects](https://github.com/chetanengineer3655/my-first-project)
+## Other practice
+- [Python practice](https://github.com/chetanengineer3655/my-first-project) — small examples and exercises
 
-## My goal
-Understand the programs I practice and build small, useful projects step by step.
+## Learning goals
+Understand each program, try different inputs and improve it through practice.
